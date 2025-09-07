@@ -68,7 +68,7 @@ export function Navigation() {
               <div className="w-10 h-10 bg-gradient-to-r from-primary to-accent rounded-lg flex items-center justify-center">
                 <i className="fas fa-rocket text-white text-lg" data-testid="logo-icon"></i>
               </div>
-              <span className="text-xl font-bold glow-text" data-testid="logo-text">John Doe</span>
+              <span className="text-xl font-bold glow-text" data-testid="logo-text">Bharath Kumar</span>
             </motion.div>
             
             {/* Desktop Navigation */}

@@ -130,7 +130,7 @@ export function Contact() {
                     </div>
                     <div>
                       <h4 className="font-semibold">Email</h4>
-                      <p className="text-muted-foreground">john.doe@example.com</p>
+                      <p className="text-muted-foreground">bharathkumarc192@gmail.com</p>
                     </div>
                   </div>
 
@@ -140,7 +140,7 @@ export function Contact() {
                     </div>
                     <div>
                       <h4 className="font-semibold">Phone</h4>
-                      <p className="text-muted-foreground">+1 (555) 123-4567</p>
+                      <p className="text-muted-foreground">9063614823</p>
                     </div>
                   </div>
 
@@ -150,7 +150,7 @@ export function Contact() {
                     </div>
                     <div>
                       <h4 className="font-semibold">Location</h4>
-                      <p className="text-muted-foreground">San Francisco, CA</p>
+                      <p className="text-muted-foreground">Miyapur New Colony, 500049</p>
                     </div>
                   </div>
                 </div>

@@ -2,33 +2,15 @@ import { motion } from 'framer-motion';
 import { useIntersectionObserver } from '@/hooks/useIntersectionObserver';
 
 const techStack = [
-  // Frontend Row
+  // Core Skills
   { name: 'HTML5', icon: 'fab fa-html5', color: 'bg-orange-500', hoverColor: 'hover:shadow-orange-500/50' },
   { name: 'CSS3', icon: 'fab fa-css3-alt', color: 'bg-blue-500', hoverColor: 'hover:shadow-blue-500/50' },
   { name: 'JavaScript', icon: 'fab fa-js-square', color: 'bg-yellow-500', hoverColor: 'hover:shadow-yellow-500/50' },
-  { name: 'Tailwind', icon: 'fas fa-wind', color: 'bg-cyan-500', hoverColor: 'hover:shadow-cyan-500/50' },
-  { name: 'React', icon: 'fab fa-react', color: 'bg-blue-600', hoverColor: 'hover:shadow-blue-600/50' },
-  { name: 'Angular', icon: 'fab fa-angular', color: 'bg-red-500', hoverColor: 'hover:shadow-red-500/50' },
-  { name: 'Vue.js', icon: 'fab fa-vuejs', color: 'bg-green-500', hoverColor: 'hover:shadow-green-500/50' },
-  { name: 'TypeScript', icon: 'fas fa-code', color: 'bg-blue-700', hoverColor: 'hover:shadow-blue-700/50' },
-
-  // Backend Row
-  { name: 'Node.js', icon: 'fab fa-node-js', color: 'bg-green-600', hoverColor: 'hover:shadow-green-600/50' },
   { name: 'Python', icon: 'fab fa-python', color: 'bg-blue-400', hoverColor: 'hover:shadow-blue-400/50' },
-  { name: 'Java', icon: 'fab fa-java', color: 'bg-red-600', hoverColor: 'hover:shadow-red-600/50' },
-  { name: 'PHP', icon: 'fab fa-php', color: 'bg-purple-600', hoverColor: 'hover:shadow-purple-600/50' },
-  { name: 'Laravel', icon: 'fab fa-laravel', color: 'bg-red-500', hoverColor: 'hover:shadow-red-500/50' },
-  { name: 'MongoDB', icon: 'fas fa-leaf', color: 'bg-green-500', hoverColor: 'hover:shadow-green-500/50' },
+  { name: 'Django', icon: 'fas fa-code', color: 'bg-green-700', hoverColor: 'hover:shadow-green-700/50' },
   { name: 'MySQL', icon: 'fas fa-database', color: 'bg-blue-500', hoverColor: 'hover:shadow-blue-500/50' },
-  { name: 'PostgreSQL', icon: 'fas fa-elephant', color: 'bg-blue-800', hoverColor: 'hover:shadow-blue-800/50' },
-
-  // Tools Row
-  { name: 'Docker', icon: 'fab fa-docker', color: 'bg-blue-500', hoverColor: 'hover:shadow-blue-500/50' },
-  { name: 'AWS', icon: 'fab fa-aws', color: 'bg-orange-500', hoverColor: 'hover:shadow-orange-500/50' },
-  { name: 'Git', icon: 'fab fa-git-alt', color: 'bg-orange-600', hoverColor: 'hover:shadow-orange-600/50' },
-  { name: 'Firebase', icon: 'fas fa-fire', color: 'bg-yellow-500', hoverColor: 'hover:shadow-yellow-500/50' },
-  { name: 'Figma', icon: 'fab fa-figma', color: 'bg-pink-500', hoverColor: 'hover:shadow-pink-500/50' },
-  { name: 'GraphQL', icon: 'fas fa-project-diagram', color: 'bg-pink-600', hoverColor: 'hover:shadow-pink-600/50' },
+  { name: 'React', icon: 'fab fa-react', color: 'bg-blue-600', hoverColor: 'hover:shadow-blue-600/50' },
+  { name: 'AI Tools', icon: 'fas fa-brain', color: 'bg-purple-600', hoverColor: 'hover:shadow-purple-600/50' },
 ];
 
 const skillCategories = [
@@ -37,21 +19,21 @@ const skillCategories = [
     icon: 'fas fa-code',
     color: 'bg-primary/20',
     iconColor: 'text-primary',
-    description: 'React, Next.js, TypeScript, Tailwind CSS, Three.js',
+    description: 'HTML, CSS, JavaScript, React, Responsive Design',
   },
   {
     title: 'Backend Development',
     icon: 'fas fa-server',
     color: 'bg-accent/20',
     iconColor: 'text-accent',
-    description: 'Node.js, Express, Python, PostgreSQL, MongoDB',
+    description: 'Python, Django, MySQL, Database Management',
   },
   {
-    title: 'DevOps & Cloud',
-    icon: 'fas fa-cloud',
+    title: 'AI-Assisted Development',
+    icon: 'fas fa-brain',
     color: 'bg-pink-400/20',
     iconColor: 'text-pink-400',
-    description: 'AWS, Docker, Kubernetes, CI/CD, Vercel',
+    description: 'VIBE Coding, AI Tools, Smart Development Practices',
   },
 ];
 

@@ -30,10 +30,10 @@ export function About() {
             <div className="glass-effect rounded-2xl p-8" data-testid="about-journey">
               <h3 className="text-2xl font-bold mb-4 text-primary">My Journey</h3>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                With over 5 years of experience in full-stack development, I've worked with startups and established companies to bring digital products to life. My expertise spans across modern web technologies, mobile applications, and cloud infrastructure.
+                I am a 2nd year student in Mallatreddy University. I have completed two projects and specialize in web development using modern technologies. As an AI-assisted developer, I leverage cutting-edge tools to create efficient and innovative solutions.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                I believe in writing clean, maintainable code and creating user experiences that not only look great but also perform exceptionally well.
+                I believe in creating user-friendly websites that solve real-world problems while maintaining clean, efficient code standards.
               </p>
             </div>
 
@@ -43,7 +43,7 @@ export function About() {
                 whileHover={{ scale: 1.05 }}
                 data-testid="stat-projects"
               >
-                <div className="text-3xl font-bold text-primary mb-2">50+</div>
+                <div className="text-3xl font-bold text-primary mb-2">2+</div>
                 <div className="text-muted-foreground">Projects Completed</div>
               </motion.div>
               <motion.div 
@@ -51,8 +51,8 @@ export function About() {
                 whileHover={{ scale: 1.05 }}
                 data-testid="stat-experience"
               >
-                <div className="text-3xl font-bold text-accent mb-2">5+</div>
-                <div className="text-muted-foreground">Years Experience</div>
+                <div className="text-3xl font-bold text-accent mb-2">2nd</div>
+                <div className="text-muted-foreground">Year Student</div>
               </motion.div>
             </div>
           </motion.div>
@@ -76,8 +76,8 @@ export function About() {
                     <i className="fas fa-laptop-code text-primary"></i>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-lg mb-2">Full Stack Development</h4>
-                    <p className="text-muted-foreground">Building scalable web applications with modern frameworks and technologies.</p>
+                    <h4 className="font-semibold text-lg mb-2">Web Development</h4>
+                    <p className="text-muted-foreground">Creating responsive and interactive websites using modern web technologies.</p>
                   </div>
                 </motion.div>
 
@@ -90,8 +90,8 @@ export function About() {
                     <i className="fas fa-mobile-alt text-accent"></i>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-lg mb-2">Mobile Development</h4>
-                    <p className="text-muted-foreground">Creating responsive mobile applications using React Native and Flutter.</p>
+                    <h4 className="font-semibold text-lg mb-2">AI-Assisted Development</h4>
+                    <p className="text-muted-foreground">Leveraging AI tools to enhance development workflow and create smarter solutions.</p>
                   </div>
                 </motion.div>
 
@@ -104,8 +104,8 @@ export function About() {
                     <i className="fas fa-cloud text-pink-400"></i>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-lg mb-2">Cloud Infrastructure</h4>
-                    <p className="text-muted-foreground">Deploying and managing applications on AWS, Google Cloud, and Azure.</p>
+                    <h4 className="font-semibold text-lg mb-2">Database Management</h4>
+                    <p className="text-muted-foreground">Working with MySQL and other databases to store and manage application data.</p>
                   </div>
                 </motion.div>
               </div>

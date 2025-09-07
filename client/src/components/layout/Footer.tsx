@@ -20,11 +20,11 @@ export function Footer() {
             <div className="w-10 h-10 bg-gradient-to-r from-primary to-accent rounded-lg flex items-center justify-center">
               <i className="fas fa-rocket text-white text-lg"></i>
             </div>
-            <span className="text-xl font-bold glow-text">John Doe</span>
+            <span className="text-xl font-bold glow-text">Bharath Kumar</span>
           </motion.div>
           
           <p className="text-muted-foreground max-w-2xl mx-auto" data-testid="footer-description">
-            Full Stack Developer passionate about creating innovative solutions that make a difference.
+            AI-Assisted Web Developer passionate about creating innovative solutions using modern technologies.
           </p>
 
           <div className="flex justify-center space-x-6" data-testid="footer-social-links">
@@ -45,7 +45,7 @@ export function Footer() {
 
           <div className="pt-6 border-t border-border/50">
             <p className="text-sm text-muted-foreground" data-testid="footer-copyright">
-              © 2024 John Doe. All rights reserved. Built with ❤️ using React & Three.js
+              © 2024 Bharath Kumar. All rights reserved.
             </p>
           </div>
         </div>

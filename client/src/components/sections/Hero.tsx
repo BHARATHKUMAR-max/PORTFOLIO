@@ -43,7 +43,7 @@ export function Hero() {
               data-testid="hero-badge"
             >
               <i className="fas fa-star text-accent mr-2"></i>
-              <span className="text-sm text-muted-foreground">Full Stack Developer Portfolio</span>
+              <span className="text-sm text-muted-foreground">AI-Assisted Developer Portfolio</span>
             </motion.div>
 
             <motion.h1 
@@ -53,8 +53,8 @@ export function Hero() {
               transition={{ duration: 0.8, delay: 0.6 }}
               data-testid="hero-title"
             >
-              Providing <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-pink-400 glow-text">the best</span><br />
-              project experience.
+              I am a <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-pink-400 glow-text">VIBE coder</span><br />
+              which is (AI-assisted developer)
             </motion.h1>
 
             <motion.p 
@@ -64,7 +64,7 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.8 }}
               data-testid="hero-description"
             >
-              I'm a Full Stack Software Engineer with experience in Website, Mobile, and Software development. Check out my projects and skills.
+              I am a Web Developer experienced in websites. Currently a 2nd year student at Mallatreddy University with expertise in modern web technologies.
             </motion.p>
 
             <motion.div 
