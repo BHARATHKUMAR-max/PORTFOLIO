@@ -94,15 +94,83 @@ export function Hero() {
             </motion.div>
           </motion.div>
 
-          {/* Right Content - Tech Icons Orbit */}
+          {/* Right Content - Tech Icons Display */}
           <motion.div 
-            className="flex justify-center lg:justify-end"
+            className="flex justify-center lg:justify-end relative"
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            <div className="relative w-80 h-80" data-testid="tech-orbit">
-              <TechOrbit />
+            {/* Large central glow effect */}
+            <div className="absolute inset-0 bg-gradient-radial from-primary/20 via-accent/10 to-transparent blur-3xl" />
+            
+            {/* Tech stack in a more spacey layout */}
+            <div className="relative grid grid-cols-2 gap-8 p-8" data-testid="tech-display">
+              {/* Central elements */}
+              <div className="col-span-2 flex justify-center mb-4">
+                <motion.div
+                  className="relative w-20 h-20 bg-gradient-to-r from-primary to-accent rounded-2xl flex items-center justify-center shadow-2xl animate-glow-pulse"
+                  animate={{ rotate: [0, 10, -10, 0] }}
+                  transition={{ duration: 4, repeat: Infinity }}
+                >
+                  <i className="fas fa-atom text-white text-2xl" />
+                </motion.div>
+              </div>
+              
+              {/* Side tech icons - matching your reference image layout */}
+              <div className="flex flex-col items-center space-y-6">
+                <motion.div
+                  className="w-16 h-16 bg-blue-600 rounded-xl flex items-center justify-center shadow-lg"
+                  whileHover={{ scale: 1.1, rotate: 5 }}
+                  animate={{ y: [0, -10, 0] }}
+                  transition={{ y: { duration: 3, repeat: Infinity, delay: 0 } }}
+                >
+                  <i className="fab fa-js-square text-white text-2xl" />
+                </motion.div>
+                <motion.div
+                  className="w-12 h-12 bg-cyan-500 rounded-lg flex items-center justify-center shadow-lg"
+                  whileHover={{ scale: 1.1, rotate: -5 }}
+                  animate={{ y: [0, -5, 0] }}
+                  transition={{ y: { duration: 2.5, repeat: Infinity, delay: 0.5 } }}
+                >
+                  <i className="fab fa-react text-white text-lg" />
+                </motion.div>
+                <motion.div
+                  className="w-14 h-14 bg-green-600 rounded-xl flex items-center justify-center shadow-lg"
+                  whileHover={{ scale: 1.1, rotate: 8 }}
+                  animate={{ y: [0, -8, 0] }}
+                  transition={{ y: { duration: 3.5, repeat: Infinity, delay: 1 } }}
+                >
+                  <i className="fab fa-node-js text-white text-xl" />
+                </motion.div>
+              </div>
+              
+              <div className="flex flex-col items-center space-y-6">
+                <motion.div
+                  className="w-14 h-14 bg-blue-700 rounded-xl flex items-center justify-center shadow-lg"
+                  whileHover={{ scale: 1.1, rotate: -8 }}
+                  animate={{ y: [0, -6, 0] }}
+                  transition={{ y: { duration: 2.8, repeat: Infinity, delay: 0.3 } }}
+                >
+                  <span className="text-white font-bold text-sm">TS</span>
+                </motion.div>
+                <motion.div
+                  className="w-12 h-12 bg-orange-500 rounded-lg flex items-center justify-center shadow-lg"
+                  whileHover={{ scale: 1.1, rotate: 6 }}
+                  animate={{ y: [0, -12, 0] }}
+                  transition={{ y: { duration: 3.2, repeat: Infinity, delay: 0.8 } }}
+                >
+                  <i className="fab fa-aws text-white text-lg" />
+                </motion.div>
+                <motion.div
+                  className="w-16 h-16 bg-purple-600 rounded-xl flex items-center justify-center shadow-lg"
+                  whileHover={{ scale: 1.1, rotate: -3 }}
+                  animate={{ y: [0, -7, 0] }}
+                  transition={{ y: { duration: 4, repeat: Infinity, delay: 1.2 } }}
+                >
+                  <i className="fas fa-database text-white text-2xl" />
+                </motion.div>
+              </div>
             </div>
           </motion.div>
         </div>
