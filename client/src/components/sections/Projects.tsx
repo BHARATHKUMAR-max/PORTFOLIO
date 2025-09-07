@@ -21,8 +21,8 @@ const projects = [
     icon: 'fas fa-box',
     gradient: 'from-accent/30 to-pink-400/30',
     categoryColor: 'bg-accent',
-    demoUrl: '#',
-    codeUrl: '#',
+    demoUrl: 'https://poduct-manager.netlify.app/',
+    codeUrl: 'https://github.com/BHARATHKUMAR-max/PODUCT-MANAGER',
   },
 ];
 
