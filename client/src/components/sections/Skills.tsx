@@ -11,6 +11,7 @@ const techStack = [
   { name: 'MySQL', icon: 'fas fa-database', color: 'bg-blue-500', hoverColor: 'hover:shadow-blue-500/50' },
   { name: 'React', icon: 'fab fa-react', color: 'bg-blue-600', hoverColor: 'hover:shadow-blue-600/50' },
   { name: 'AI Tools', icon: 'fas fa-brain', color: 'bg-purple-600', hoverColor: 'hover:shadow-purple-600/50' },
+  { name: 'Prompt Engineering', icon: 'fas fa-robot', color: 'bg-indigo-600', hoverColor: 'hover:shadow-indigo-600/50' },
 ];
 
 const skillCategories = [
@@ -33,7 +34,7 @@ const skillCategories = [
     icon: 'fas fa-brain',
     color: 'bg-pink-400/20',
     iconColor: 'text-pink-400',
-    description: 'VIBE Coding, AI Tools, Smart Development Practices',
+    description: 'VIBE Coding, AI Tools, Prompt Engineering, Smart Development Practices',
   },
 ];
 
