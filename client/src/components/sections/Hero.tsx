@@ -64,7 +64,7 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.8 }}
               data-testid="hero-description"
             >
-              I am a Web Developer experienced in websites. Currently a 2nd year student at Mallatreddy University with expertise in modern web technologies.
+              I am a Web Developer experienced in websites. Currently a 2nd year student at Mallareddy University with expertise in modern web technologies.
             </motion.p>
 
             <motion.div 
