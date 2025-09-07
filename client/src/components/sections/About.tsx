@@ -30,7 +30,7 @@ export function About() {
             <div className="glass-effect rounded-2xl p-8" data-testid="about-journey">
               <h3 className="text-2xl font-bold mb-4 text-primary">My Journey</h3>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                I am a 2nd year student in Mallatreddy University. I have completed two projects and specialize in web development using modern technologies. As an AI-assisted developer, I leverage cutting-edge tools to create efficient and innovative solutions.
+                I am a 2nd year student in Mallareddy University. I have completed two projects and specialize in web development using modern technologies. As an AI-assisted developer, I leverage cutting-edge tools to create efficient and innovative solutions.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 I believe in creating user-friendly websites that solve real-world problems while maintaining clean, efficient code standards.
