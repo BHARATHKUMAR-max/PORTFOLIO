@@ -12,6 +12,7 @@ const techStack = [
   { name: 'React', icon: 'fab fa-react', color: 'bg-blue-600', hoverColor: 'hover:shadow-blue-600/50' },
   { name: 'AI Tools', icon: 'fas fa-brain', color: 'bg-purple-600', hoverColor: 'hover:shadow-purple-600/50' },
   { name: 'Prompt Engineering', icon: 'fas fa-robot', color: 'bg-indigo-600', hoverColor: 'hover:shadow-indigo-600/50' },
+  { name: 'C Programming', icon: 'fas fa-code', color: 'bg-gray-600', hoverColor: 'hover:shadow-gray-600/50' },
 ];
 
 const skillCategories = [

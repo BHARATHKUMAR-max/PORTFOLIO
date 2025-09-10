@@ -68,7 +68,7 @@ export function Hero() {
             </motion.p>
 
             <motion.div 
-              className="flex flex-col sm:flex-row gap-4 pt-4"
+              className="flex justify-center lg:justify-start pt-4"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 1.0 }}
@@ -81,15 +81,6 @@ export function Hero() {
                 data-testid="button-view-work"
               >
                 View My Work
-              </motion.button>
-              <motion.button 
-                onClick={downloadCV}
-                className="px-8 py-4 glass-effect hover:bg-secondary/80 rounded-xl font-semibold border border-border transition-all duration-300 magnetic-hover"
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                data-testid="button-download-cv"
-              >
-                Download CV
               </motion.button>
             </motion.div>
           </motion.div>
