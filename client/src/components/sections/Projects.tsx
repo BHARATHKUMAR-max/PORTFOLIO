@@ -24,17 +24,6 @@ const projects = [
     demoUrl: 'https://poduct-manager.netlify.app/',
     codeUrl: 'https://github.com/BHARATHKUMAR-max/PODUCT-MANAGER',
   },
-  {
-    title: 'FitFlow',
-    description: 'A modern fitness tracking application designed to help users monitor their workouts, track progress, and maintain a healthy lifestyle.',
-    tech: ['React', 'Node.js', 'MongoDB', 'CSS'],
-    category: 'Fitness App',
-    icon: 'fas fa-dumbbell',
-    gradient: 'from-green-500/30 to-blue-500/30',
-    categoryColor: 'bg-green-500',
-    demoUrl: 'https://fitflow-16.onrender.com',
-    codeUrl: 'https://github.com/BHARATHKUMAR-max/FITFLOW',
-  },
 ];
 
 export function Projects() {
