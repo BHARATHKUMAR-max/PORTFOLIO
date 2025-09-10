@@ -10,8 +10,8 @@ const projects = [
     icon: 'fas fa-pills',
     gradient: 'from-primary/30 to-accent/30',
     categoryColor: 'bg-primary',
-    demoUrl: '#',
-    codeUrl: '#',
+    demoUrl: 'https://fitflow-16.onrender.com',
+    codeUrl: 'https://github.com/BHARATHKUMAR-max/FITFLOW',
   },
   {
     title: 'Product Manager',
